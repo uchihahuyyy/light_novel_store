@@ -1,0 +1,33 @@
+.detail-container {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 6px;
+}
+
+.detail-container img {
+    width: 250px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.detail-info {
+    flex: 1;
+}
+
+.detail-info h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.detail-info p {
+    margin-bottom: 15px;
+}
+
+.detail-info button {
+    background-color: #f0c040;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
